@@ -15,7 +15,7 @@ jobs:
       contents: 'write'
     defaults:
       run:
-        working-directory: '1.21.11-fabric/'
+        working-directory: '26.2-fabric/'
 
     steps:
       - uses: 'actions/checkout@v6'
@@ -38,5 +38,5 @@ jobs:
       - name: 'Upload release'
         uses: 'softprops/action-gh-release@v2'
         with:
-          files: '1.21.11-fabric/build/libs/*'
+          files: '26.2-fabric/build/libs/*'
         if: github.ref_type == 'tag'
